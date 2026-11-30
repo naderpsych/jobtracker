@@ -350,7 +350,7 @@
 "internship": false,
 "first_seen": "2026-09-28",
 "v": 3,
-"last_seen": "2026-11-04"
+"last_seen": "2026-11-30"
 },
 "94545": {
 "relevant": true,
@@ -1577,6 +1577,22 @@
 "internship": false,
 "first_seen": "2026-11-30",
 "v": 3
+},
+"90678": {
+"relevant": true,
+"reason": "מוזכר במפורש: פסיכולוגיה קלינית",
+"internship": false,
+"first_seen": "2026-11-30",
+"v": 3,
+"last_seen": "2026-11-30"
+},
+"95599": {
+"relevant": true,
+"reason": "משרת פסיכולוג/ית ללא התמחות מוגדרת (פתוחה)",
+"internship": false,
+"first_seen": "2026-11-30",
+"v": 3,
+"last_seen": "2026-11-30"
 }
 }
 }
