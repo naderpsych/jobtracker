@@ -1600,6 +1600,21 @@
 "internship": true,
 "first_seen": "2026-12-06",
 "v": 3
+},
+"95099": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-07",
+"v": 3
+},
+"95631": {
+"relevant": true,
+"reason": "מוזכר במפורש: פסיכולוגיה קלינית",
+"internship": true,
+"first_seen": "2026-12-07",
+"v": 3,
+"last_seen": "2026-12-07"
 }
 }
 }
