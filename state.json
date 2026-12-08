@@ -1622,6 +1622,21 @@
 "internship": false,
 "first_seen": "2026-12-07",
 "v": 3
+},
+"93958": {
+"relevant": true,
+"reason": "מוזכר במפורש: פסיכולוגיות קליניות",
+"internship": false,
+"first_seen": "2026-12-08",
+"v": 3,
+"last_seen": "2026-12-08"
+},
+"95132": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-08",
+"v": 3
 }
 }
 }
