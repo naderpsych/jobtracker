@@ -1657,6 +1657,44 @@
 "first_seen": "2026-12-10",
 "v": 3,
 "last_seen": "2026-12-10"
+},
+"95645": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-10",
+"v": 3
+},
+"95644": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-10",
+"v": 3
+},
+"93020": {
+"relevant": true,
+"reason": "משרת פסיכולוג/ית ללא התמחות מוגדרת (פתוחה)",
+"internship": true,
+"first_seen": "2026-12-10",
+"v": 3,
+"last_seen": "2026-12-10"
+},
+"92780": {
+"relevant": true,
+"reason": "משרת פסיכולוג/ית הכוללת מסלול קליני",
+"internship": false,
+"first_seen": "2026-12-10",
+"v": 3,
+"last_seen": "2026-12-10"
+},
+"95643": {
+"relevant": true,
+"reason": "משרת פסיכולוג/ית ללא התמחות מוגדרת (פתוחה)",
+"internship": false,
+"first_seen": "2026-12-10",
+"v": 3,
+"last_seen": "2026-12-10"
 }
 }
 }
