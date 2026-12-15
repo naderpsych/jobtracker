@@ -1710,6 +1710,21 @@
 "first_seen": "2026-12-15",
 "v": 3,
 "last_seen": "2026-12-15"
+},
+"95669": {
+"relevant": true,
+"reason": "מוזכר במפורש: פסיכולוגיה קלינית",
+"internship": false,
+"first_seen": "2026-12-15",
+"v": 3,
+"last_seen": "2026-12-15"
+},
+"95668": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-15",
+"v": 3
 }
 }
 }
