@@ -1695,6 +1695,21 @@
 "internship": false,
 "first_seen": "2026-12-15",
 "v": 3
+},
+"95665": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-15",
+"v": 3
+},
+"93019": {
+"relevant": true,
+"reason": "מסלול אחר הפתוח גם לבוגרי קליני",
+"internship": true,
+"first_seen": "2026-12-15",
+"v": 3,
+"last_seen": "2026-12-15"
 }
 }
 }
