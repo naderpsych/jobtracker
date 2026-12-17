@@ -1717,6 +1717,29 @@
 "internship": false,
 "first_seen": "2026-12-17",
 "v": 3
+},
+"95676": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-17",
+"v": 3
+},
+"95679": {
+"relevant": true,
+"reason": "מסלול אחר הפתוח גם לבוגרי קליני",
+"internship": false,
+"first_seen": "2026-12-17",
+"v": 3,
+"last_seen": "2026-12-17"
+},
+"95678": {
+"relevant": true,
+"reason": "מסלול אחר הפתוח גם לבוגרי קליני",
+"internship": false,
+"first_seen": "2026-12-17",
+"v": 3,
+"last_seen": "2026-12-17"
 }
 }
 }
