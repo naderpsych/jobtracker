@@ -8,14 +8,6 @@
 "v": 3,
 "last_seen": "2026-12-09"
 },
-"92486": {
-"relevant": true,
-"reason": "משרת פסיכולוג/ית ללא התמחות מוגדרת (פתוחה)",
-"internship": true,
-"first_seen": "2026-07-06",
-"v": 3,
-"last_seen": "2026-11-04"
-},
 "86638": {
 "relevant": true,
 "reason": "מוזכר במפורש: פסיכולוג קליני",
@@ -30,7 +22,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "90098": {
 "relevant": true,
@@ -38,7 +30,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "89806": {
 "relevant": true,
@@ -46,7 +38,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "89808": {
 "relevant": true,
@@ -54,7 +46,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "89807": {
 "relevant": true,
@@ -62,7 +54,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "82910": {
 "relevant": true,
@@ -70,7 +62,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "93008": {
 "relevant": true,
@@ -78,7 +70,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "93788": {
 "relevant": true,
@@ -86,15 +78,7 @@
 "internship": false,
 "first_seen": "2026-07-06",
 "v": 3,
-"last_seen": "2026-12-19"
-},
-"94775": {
-"relevant": true,
-"reason": "מוזכר במפורש: פסיכולוגיה קלינית",
-"internship": false,
-"first_seen": "2026-07-07",
-"v": 3,
-"last_seen": "2026-11-04"
+"last_seen": "2026-12-20"
 },
 "94896": {
 "relevant": true,
@@ -110,7 +94,7 @@
 "internship": false,
 "first_seen": "2026-07-15",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "89663": {
 "relevant": true,
@@ -118,7 +102,7 @@
 "internship": false,
 "first_seen": "2026-07-25",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "87767": {
 "relevant": true,
@@ -126,7 +110,7 @@
 "internship": false,
 "first_seen": "2026-07-30",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "86646": {
 "relevant": true,
@@ -134,7 +118,7 @@
 "internship": false,
 "first_seen": "2026-08-02",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95142": {
 "relevant": true,
@@ -158,7 +142,7 @@
 "internship": false,
 "first_seen": "2026-08-12",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95189": {
 "relevant": true,
@@ -166,7 +150,7 @@
 "internship": false,
 "first_seen": "2026-08-13",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "94488": {
 "relevant": true,
@@ -246,7 +230,7 @@
 "internship": false,
 "first_seen": "2026-09-17",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95334": {
 "relevant": true,
@@ -262,7 +246,7 @@
 "internship": false,
 "first_seen": "2026-09-28",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "94545": {
 "relevant": true,
@@ -270,7 +254,7 @@
 "internship": false,
 "first_seen": "2026-09-28",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "94146": {
 "relevant": true,
@@ -302,7 +286,7 @@
 "internship": false,
 "first_seen": "2026-10-07",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95399": {
 "relevant": true,
@@ -310,7 +294,7 @@
 "internship": false,
 "first_seen": "2026-10-08",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95403": {
 "relevant": true,
@@ -334,7 +318,7 @@
 "internship": false,
 "first_seen": "2026-10-11",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95411": {
 "relevant": true,
@@ -342,7 +326,7 @@
 "internship": false,
 "first_seen": "2026-10-11",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95419": {
 "relevant": true,
@@ -486,7 +470,7 @@
 "internship": false,
 "first_seen": "2026-10-29",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95478": {
 "relevant": true,
@@ -559,34 +543,6 @@
 "first_seen": "2026-11-03",
 "v": 3,
 "last_seen": "2026-11-15"
-},
-"94644": {
-"relevant": false,
-"reason": "",
-"internship": false,
-"first_seen": "2026-11-04",
-"v": 3
-},
-"93136": {
-"relevant": false,
-"reason": "",
-"internship": false,
-"first_seen": "2026-11-04",
-"v": 3
-},
-"95501": {
-"relevant": false,
-"reason": "",
-"internship": false,
-"first_seen": "2026-11-04",
-"v": 3
-},
-"95502": {
-"relevant": false,
-"reason": "",
-"internship": false,
-"first_seen": "2026-11-04",
-"v": 3
 },
 "95024": {
 "relevant": false,
@@ -901,7 +857,7 @@
 "internship": true,
 "first_seen": "2026-11-18",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95559": {
 "relevant": true,
@@ -1002,7 +958,7 @@
 "internship": false,
 "first_seen": "2026-11-21",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95566": {
 "relevant": false,
@@ -1179,7 +1135,7 @@
 "internship": false,
 "first_seen": "2026-11-29",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "94903": {
 "relevant": false,
@@ -1194,7 +1150,7 @@
 "internship": false,
 "first_seen": "2026-11-30",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95599": {
 "relevant": true,
@@ -1210,7 +1166,7 @@
 "internship": false,
 "first_seen": "2026-12-01",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95603": {
 "relevant": false,
@@ -1253,7 +1209,7 @@
 "internship": false,
 "first_seen": "2026-12-03",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95611": {
 "relevant": false,
@@ -1268,7 +1224,7 @@
 "internship": false,
 "first_seen": "2026-12-03",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95084": {
 "relevant": false,
@@ -1290,7 +1246,7 @@
 "internship": false,
 "first_seen": "2026-12-03",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95617": {
 "relevant": true,
@@ -1298,7 +1254,7 @@
 "internship": true,
 "first_seen": "2026-12-03",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95629": {
 "relevant": true,
@@ -1306,7 +1262,7 @@
 "internship": false,
 "first_seen": "2026-12-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95625": {
 "relevant": false,
@@ -1321,7 +1277,7 @@
 "internship": true,
 "first_seen": "2026-12-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95623": {
 "relevant": false,
@@ -1343,7 +1299,7 @@
 "internship": false,
 "first_seen": "2026-12-06",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "94055": {
 "relevant": false,
@@ -1365,7 +1321,7 @@
 "internship": true,
 "first_seen": "2026-12-07",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95632": {
 "relevant": false,
@@ -1380,7 +1336,7 @@
 "internship": true,
 "first_seen": "2026-12-07",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "94563": {
 "relevant": false,
@@ -1395,7 +1351,7 @@
 "internship": false,
 "first_seen": "2026-12-08",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95132": {
 "relevant": false,
@@ -1452,7 +1408,7 @@
 "internship": false,
 "first_seen": "2026-12-10",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95645": {
 "relevant": false,
@@ -1474,7 +1430,7 @@
 "internship": true,
 "first_seen": "2026-12-10",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "92780": {
 "relevant": true,
@@ -1482,7 +1438,7 @@
 "internship": false,
 "first_seen": "2026-12-10",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95643": {
 "relevant": true,
@@ -1490,7 +1446,7 @@
 "internship": false,
 "first_seen": "2026-12-10",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95647": {
 "relevant": true,
@@ -1498,7 +1454,7 @@
 "internship": true,
 "first_seen": "2026-12-10",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95646": {
 "relevant": true,
@@ -1506,7 +1462,7 @@
 "internship": true,
 "first_seen": "2026-12-10",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "94925": {
 "relevant": false,
@@ -1528,7 +1484,7 @@
 "internship": false,
 "first_seen": "2026-12-13",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95651": {
 "relevant": false,
@@ -1550,7 +1506,7 @@
 "internship": true,
 "first_seen": "2026-12-14",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95659": {
 "relevant": false,
@@ -1579,7 +1535,7 @@
 "internship": true,
 "first_seen": "2026-12-15",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95669": {
 "relevant": true,
@@ -1587,7 +1543,7 @@
 "internship": false,
 "first_seen": "2026-12-15",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95668": {
 "relevant": false,
@@ -1637,7 +1593,7 @@
 "internship": false,
 "first_seen": "2026-12-17",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95678": {
 "relevant": true,
@@ -1645,7 +1601,7 @@
 "internship": false,
 "first_seen": "2026-12-17",
 "v": 3,
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "95681": {
 "relevant": false,
