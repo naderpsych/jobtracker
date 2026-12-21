@@ -502,7 +502,7 @@
 "internship": true,
 "first_seen": "2026-11-03",
 "v": 3,
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-21"
 },
 "93524": {
 "relevant": true,
@@ -510,7 +510,7 @@
 "internship": false,
 "first_seen": "2026-11-03",
 "v": 3,
-"last_seen": "2026-11-24"
+"last_seen": "2026-12-21"
 },
 "94376": {
 "relevant": true,
@@ -1609,6 +1609,48 @@
 "reason": "",
 "internship": false,
 "first_seen": "2026-12-20",
+"v": 3
+},
+"91147": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-21",
+"v": 3
+},
+"89781": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-21",
+"v": 3
+},
+"95024": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-21",
+"v": 3
+},
+"95695": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-21",
+"v": 3
+},
+"95693": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-21",
+"v": 3
+},
+"95692": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-21",
 "v": 3
 }
 }
