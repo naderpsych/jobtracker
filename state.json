@@ -1564,6 +1564,28 @@
 "first_seen": "2026-12-26",
 "v": 3,
 "last_seen": "2026-12-27"
+},
+"95146": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-27",
+"v": 3
+},
+"83285": {
+"relevant": true,
+"reason": "מוזכר במפורש: פסיכולוג קליני",
+"internship": false,
+"first_seen": "2026-12-27",
+"v": 3,
+"last_seen": "2026-12-27"
+},
+"95281": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-27",
+"v": 3
 }
 }
 }
