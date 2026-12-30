@@ -1633,6 +1633,35 @@
 "internship": false,
 "first_seen": "2026-12-29",
 "v": 3
+},
+"95730": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-30",
+"v": 3
+},
+"95731": {
+"relevant": true,
+"reason": "מוזכר במפורש: פסיכולוגית קלינית",
+"internship": false,
+"first_seen": "2026-12-30",
+"v": 3,
+"last_seen": "2026-12-30"
+},
+"94344": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-30",
+"v": 3
+},
+"95728": {
+"relevant": false,
+"reason": "",
+"internship": false,
+"first_seen": "2026-12-30",
+"v": 3
 }
 }
 }
